@@ -107,6 +107,10 @@ section{position:relative;z-index:1;padding:6rem 3rem;max-width:1100px;margin:0 
 .card-challenge-text{font-size:.8rem;color:#a8b2c8;line-height:1.6;}
 .card-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.2rem;}
 .tag{font-family:'Space Mono',monospace;font-size:.6rem;padding:.25rem .65rem;border:1px solid var(--border);border-radius:3px;color:var(--muted);letter-spacing:.5px;}
+.demo-creds{background:rgba(0,255,195,0.04);border:1px dashed rgba(0,255,195,0.3);border-radius:6px;padding:.8rem 1rem;margin-bottom:1.2rem;}
+.demo-creds-label{font-family:'Space Mono',monospace;font-size:.6rem;color:var(--cyan);letter-spacing:1px;margin-bottom:.4rem;}
+.demo-creds-row{display:flex;gap:1.2rem;flex-wrap:wrap;font-size:.8rem;color:#a8b2c8;}
+.demo-creds code{font-family:'Space Mono',monospace;color:var(--cyan);background:var(--cyan-dim);padding:.15rem .5rem;border-radius:3px;font-size:.75rem;}
 .card-footer{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--border);padding-top:1rem;margin-top:auto;}
 .live-link{font-family:'Space Mono',monospace;font-size:.7rem;color:var(--cyan);letter-spacing:1px;text-decoration:none;text-transform:uppercase;display:flex;align-items:center;gap:.4rem;}
 .live-link::after{content:'→';transition:transform .2s;}
@@ -377,6 +381,15 @@ footer{position:relative;z-index:1;text-align:center;padding:2rem 3rem;border-to
         <span class="tag">Spring Boot</span><span class="tag">PostgreSQL</span><span class="tag">JPA/Hibernate</span>
         <span class="tag">REST APIs</span><span class="tag">Aiven</span><span class="tag">Render</span>
       </div>
+      <!-- NEW: demo credentials -->
+      <div class="demo-creds">
+        <div class="demo-creds-label">// demo admin login</div>
+        <div class="demo-creds-row">
+          <span>Username: <code>cttc</code></span>
+          <span>Password: <code>c</code></span>
+        </div>
+      </div>
+      <div class="card-footer">
       <div class="card-footer">
         <a class="live-link" href="https://college-registration-a16p.onrender.com/menu/home" target="_blank">View Live Demo</a>
         <span class="project-status">Live</span>
